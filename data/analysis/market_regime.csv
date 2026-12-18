@@ -1,2 +1,2 @@
 ndx_direction,spy_direction,soxx_direction,dia_direction,market_score,market_regime,divergence,data_source
-BEARISH,BEARISH,BEARISH,BEARISH,0.0,RISK-OFF,nan,STEP1_ADAPTED
+NEUTRAL,NEUTRAL,BULLISH,BEARISH,52.94117647058824,NEUTRAL,Semiconductors stronger than Nasdaq,STEP1_ADAPTED
