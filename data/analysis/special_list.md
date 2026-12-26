@@ -4,180 +4,180 @@ STRUCTURES : 20
 
 ## 1. SPY
 
-- RR Score: 87.31
-- CALL BUY EST. 750.0 DTE 17
-- CALL Premium: $15,686,240
-- PUT SELL EST. 705.0 DTE 24
-- PUT Premium: $11,537,403
+- RR Score: 96.69
+- CALL BUY EST. 741.0 DTE 2
+- CALL Premium: $10,500,401
+- PUT SELL EST. 740.0 DTE 2
+- PUT Premium: $8,715,781
 - Structure: BULLISH RISK-REVERSAL
 
 ## 2. QQQ
 
-- RR Score: 75.25
-- CALL BUY EST. 680.0 DTE 24
-- CALL Premium: $21,391,207
-- PUT SELL EST. 630.0 DTE 24
-- PUT Premium: $1,087,218
+- RR Score: 67.16
+- CALL BUY EST. 685.0 DTE 83
+- CALL Premium: $2,325,969
+- PUT SELL EST. 675.0 DTE 83
+- PUT Premium: $3,884,370
 - Structure: BULLISH RISK-REVERSAL
 
-## 3. SNDK
+## 3. IWM
 
-- RR Score: 68.44
-- CALL BUY EST. 92.0 DTE 9
-- CALL Premium: $4,290,420
-- PUT SELL EST. 88.75 DTE 9
-- PUT Premium: $2,846,080
+- RR Score: 66.52
+- CALL BUY EST. 271.0 DTE 55
+- CALL Premium: $2,178,640
+- PUT SELL EST. 267.0 DTE 55
+- PUT Premium: $1,737,336
 - Structure: BULLISH RISK-REVERSAL
 
-## 4. NVDA
+## 4. MSTR
 
-- RR Score: 67.30
-- CALL BUY EST. 160.0 DTE 59
-- CALL Premium: $2,898,000
-- PUT SELL EST. 140.0 DTE 59
-- PUT Premium: $13,442,880
+- RR Score: 64.20
+- CALL BUY EST. 66.5 DTE 5
+- CALL Premium: $622,596
+- PUT SELL EST. 65.0 DTE 5
+- PUT Premium: $637,245
 - Structure: BULLISH RISK-REVERSAL
 
-## 5. MSFT
+## 5. TSLA
 
-- RR Score: 66.29
-- CALL BUY EST. 475.0 DTE 24
-- CALL Premium: $5,265,442
-- PUT SELL EST. 450.0 DTE 24
-- PUT Premium: $3,362,062
+- RR Score: 62.86
+- CALL BUY EST. 400.0 DTE 173
+- CALL Premium: $7,225,350
+- PUT SELL EST. 350.0 DTE 173
+- PUT Premium: $1,909,050
 - Structure: BULLISH RISK-REVERSAL
 
-## 6. PLTR
+## 6. MU
 
-- RR Score: 64.29
-- CALL BUY EST. 210.0 DTE 2
-- CALL Premium: $4,197,240
-- PUT SELL EST. 205.0 DTE 2
-- PUT Premium: $1,552,390
+- RR Score: 62.01
+- CALL BUY EST. 770.0 DTE 2
+- CALL Premium: $5,488,975
+- PUT SELL EST. 730.0 DTE 5
+- PUT Premium: $842,265
 - Structure: BULLISH RISK-REVERSAL
 
-## 7. TSLA
+## 7. WMT
 
-- RR Score: 61.93
-- CALL BUY EST. 400.0 DTE 9
-- CALL Premium: $2,264,535
-- PUT SELL EST. 390.0 DTE 1
-- PUT Premium: $3,257,200
+- RR Score: 61.96
+- CALL BUY EST. 125.0 DTE 5
+- CALL Premium: $133,374
+- PUT SELL EST. 124.0 DTE 5
+- PUT Premium: $130,732
 - Structure: BULLISH RISK-REVERSAL
 
-## 8. GOOGL
+## 8. KO
 
-- RR Score: 61.13
-- CALL BUY EST. 300.0 DTE 2
-- CALL Premium: $713,925
-- PUT SELL EST. 287.5 DTE 1
-- PUT Premium: $720,752
+- RR Score: 61.96
+- CALL BUY EST. 95.0 DTE 13
+- CALL Premium: $424,845
+- PUT SELL EST. 93.0 DTE 13
+- PUT Premium: $372,504
 - Structure: BULLISH RISK-REVERSAL
 
-## 9. GOOG
+## 9. SOXS
 
-- RR Score: 60.54
-- CALL BUY EST. 287.5 DTE 9
-- CALL Premium: $235,620
-- PUT SELL EST. 285.0 DTE 9
-- PUT Premium: $326,123
+- RR Score: 61.45
+- CALL BUY EST. 37.0 DTE 5
+- CALL Premium: $91,616
+- PUT SELL EST. 36.0 DTE 5
+- PUT Premium: $86,229
 - Structure: BULLISH RISK-REVERSAL
 
-## 10. MU
+## 10. AAPL
 
-- RR Score: 60.24
-- CALL BUY EST. 850.0 DTE 1
-- CALL Premium: $1,607,112
-- PUT SELL EST. 785.0 DTE 2
-- PUT Premium: $2,205,070
+- RR Score: 60.89
+- CALL BUY EST. 350.0 DTE 4
+- CALL Premium: $163,305
+- PUT SELL EST. 345.0 DTE 4
+- PUT Premium: $206,787
 - Structure: BULLISH RISK-REVERSAL
 
-## 11. LULU
+## 11. NVDA
 
 - RR Score: 59.62
-- CALL BUY EST. 90.0 DTE 2
-- CALL Premium: $17,700
-- PUT SELL EST. 88.0 DTE 2
-- PUT Premium: $17,608
+- CALL BUY EST. 143.0 DTE 5
+- CALL Premium: $2,815,812
+- PUT SELL EST. 138.0 DTE 5
+- PUT Premium: $522,652
 - Structure: BULLISH RISK-REVERSAL
 
-## 12. COIN
+## 12. SPCX
 
-- RR Score: 59.47
-- CALL BUY EST. 97.5 DTE 9
-- CALL Premium: $18,742
-- PUT SELL EST. 96.0 DTE 9
-- PUT Premium: $17,595
-- Structure: BULLISH RISK-REVERSAL
-
-## 13. META
-
-- RR Score: 59.38
-- CALL BUY EST. 750.0 DTE 59
-- CALL Premium: $1,602,300
-- PUT SELL EST. 700.0 DTE 59
-- PUT Premium: $1,802,130
-- Structure: BULLISH RISK-REVERSAL
-
-## 14. CRM
-
-- RR Score: 59.22
-- CALL BUY EST. 157.5 DTE 2
-- CALL Premium: $73,682
+- RR Score: 59.14
+- CALL BUY EST. 157.5 DTE 4
+- CALL Premium: $302,318
 - PUT SELL EST. 152.5 DTE 2
-- PUT Premium: $62,468
+- PUT Premium: $225,414
 - Structure: BULLISH RISK-REVERSAL
 
-## 15. USO
+## 13. DELL
 
-- RR Score: 59.19
-- CALL BUY EST. 140.0 DTE 1
-- CALL Premium: $23,373
-- PUT SELL EST. 136.0 DTE 1
-- PUT Premium: $22,144
+- RR Score: 58.74
+- CALL BUY EST. 385.0 DTE 5
+- CALL Premium: $83,625
+- PUT SELL EST. 365.0 DTE 5
+- PUT Premium: $83,420
 - Structure: BULLISH RISK-REVERSAL
 
-## 16. IBM
+## 14. USO
 
-- RR Score: 59.16
-- CALL BUY EST. 285.0 DTE 24
-- CALL Premium: $332,690
-- PUT SELL EST. 280.0 DTE 24
-- PUT Premium: $398,182
+- RR Score: 58.59
+- CALL BUY EST. 137.0 DTE 13
+- CALL Premium: $15,158
+- PUT SELL EST. 135.0 DTE 13
+- PUT Premium: $14,168
 - Structure: BULLISH RISK-REVERSAL
 
-## 17. AVGO
+## 15. AVGO
 
-- RR Score: 58.97
-- CALL BUY EST. 407.5 DTE 2
-- CALL Premium: $103,085
-- PUT SELL EST. 395.0 DTE 2
-- PUT Premium: $128,768
+- RR Score: 58.56
+- CALL BUY EST. 405.0 DTE 13
+- CALL Premium: $71,825
+- PUT SELL EST. 395.0 DTE 13
+- PUT Premium: $86,940
 - Structure: BULLISH RISK-REVERSAL
 
-## 18. WMT
+## 16. CRWV
 
-- RR Score: 58.68
-- CALL BUY EST. 124.0 DTE 2
-- CALL Premium: $41,872
-- PUT SELL EST. 120.0 DTE 2
-- PUT Premium: $49,321
+- RR Score: 58.09
+- CALL BUY EST. 60.0 DTE 34
+- CALL Premium: $65,160
+- PUT SELL EST. 57.0 DTE 34
+- PUT Premium: $73,100
 - Structure: BULLISH RISK-REVERSAL
 
-## 19. GLD
+## 17. NFLX
 
-- RR Score: 58.02
-- CALL BUY EST. 332.0 DTE 17
-- CALL Premium: $38,480
-- PUT SELL EST. 326.0 DTE 17
-- PUT Premium: $48,960
+- RR Score: 58.08
+- CALL BUY EST. 66.0 DTE 20
+- CALL Premium: $202,945
+- PUT SELL EST. 65.0 DTE 20
+- PUT Premium: $152,636
 - Structure: BULLISH RISK-REVERSAL
 
-## 20. MO
+## 18. VLO
 
-- RR Score: 57.94
-- CALL BUY EST. 77.0 DTE 2
-- CALL Premium: $11,808
-- PUT SELL EST. 75.0 DTE 2
-- PUT Premium: $11,104
+- RR Score: 58.01
+- CALL BUY EST. 370.0 DTE 55
+- CALL Premium: $72,160
+- PUT SELL EST. 360.0 DTE 55
+- PUT Premium: $68,250
+- Structure: BULLISH RISK-REVERSAL
+
+## 19. MCD
+
+- RR Score: 57.74
+- CALL BUY EST. 292.5 DTE 5
+- CALL Premium: $16,200
+- PUT SELL EST. 285.0 DTE 5
+- PUT Premium: $12,540
+- Structure: BULLISH RISK-REVERSAL
+
+## 20. GLD
+
+- RR Score: 57.72
+- CALL BUY EST. 348.0 DTE 5
+- CALL Premium: $39,467
+- PUT SELL EST. 332.0 DTE 5
+- PUT Premium: $42,560
 - Structure: BULLISH RISK-REVERSAL
